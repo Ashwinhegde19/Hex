@@ -1,0 +1,7 @@
+pynput
+sounddevice
+soundfile
+numpy
+faster-whisper
+pyperclip
+pyautogui
